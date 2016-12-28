@@ -5,10 +5,13 @@ There are several types of documentation available on this website:
 
 * ***About Peerbelt***
 	* [What is Peerbelt?](./About-‐-What-is-Peerbelt)
-	* [How it is done](./About-‐-How-it-is-done)
+	* [How it works](./About-‐-How-it-works)
 
 * ***Tracking API - Behavior Statistics, Content Metadata***
 	* [Overview](./Tracking-‐-Overview)
+	* [Simple usage](./Tracking-‐-Simple-usage)
+	* [Initialization handlers](./Tracking-‐-Initialization-handlers)
+	* [Behavioral collection control](Tracking-‐-Behavioral-collection-control)
 
 * Content Recommendations
 
