@@ -15,4 +15,5 @@ The library handles variety of behavioral events. It is designed to work on desk
 > <sub>1. While Peerbelt is not interested in associating the behavior on a page to a particular browser or device, the site owners may ask for personalization feature, for instance. In this case, browser identifying session or persitent cookies may be issued.</sub>
 
 
+
 ####[←Home](Home) ####
