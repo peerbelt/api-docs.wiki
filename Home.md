@@ -5,8 +5,8 @@ This documentation offers comprehensive coverage of two separate, autonomous Jav
 There are several types of documentation available on this website:
 
 * ***About Peerbelt***
-	* [What is Peerbelt?](./about-peerbelt/what-is-peerbelt.md)
-	* [How is it done?](./about-peerbelt/how-is-it-done.md)
+	* [What is Peerbelt?](./about-peerbelt/What is Peerbelt)
+	* [How is it done?](./about-peerbelt/How is it done)
 
 * Behavior Statistics
 
