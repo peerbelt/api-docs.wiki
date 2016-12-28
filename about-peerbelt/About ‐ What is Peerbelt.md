@@ -4,6 +4,6 @@ Peerbelt aligns the content of your website with the interests of your site visi
 
 #### [How is it done?](About-‐-How-is-it-done) ####
 
-#### [Home](Home) ####
+####↩[Home](Home) ####
 
 
