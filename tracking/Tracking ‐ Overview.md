@@ -11,7 +11,8 @@ The tracking library is designed as autonomous and is built with no dependencies
 
 The library handles variety of behavioral events. It is designed to work on desktop and mobile devices. For instance, to make a call on whether the user interacts with the content, on a mobile device the library utilizes low pass filter and accelerometer events, while on the desktop pointer events are used. The library does even integrate with Facebook and Twitter APIs (if present on the page) allowing out of box interception of content sharing/content liking events.
 
+- - - - 
+> <sub>1. While Peerbelt is not interested in associating the behavior on a page to a particular browser or device, the site owners may ask for personalization feature, for instance. In this case, browser identifying session or persitent cookies may be issued.</sub>
+
 
 ####[←Home](Home) ####
-
-> <sub>1. While Peerbelt is not interested in associating the behavior on a page to a particular browser or device, the site owners may ask for personalization feature, for instance. In this case, browser identifying session or persitent cookies may be issued.</sub>
