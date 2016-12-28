@@ -5,9 +5,10 @@ There are several types of documentation available on this website:
 
 * ***About Peerbelt***
 	* [What is Peerbelt?](./About-‐-What-is-Peerbelt)
-	* [How is it done?](./About-‐-How-is-it-done)
+	* [How it is done](./About-‐-How-it-is-done)
 
-* Behavior Statistics
+* ***Tracking API - Behavior Statistics, Content Metadata***
+	* [Overview](./Tracking-‐-Overview)
 
 * Content Recommendations
 
