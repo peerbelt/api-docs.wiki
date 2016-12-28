@@ -2,10 +2,11 @@
 To initialize the library, add this to the html page preferably before the body closing tag:
 
 ```HTML
-<script src="http://plus-track.peerbelt.com/all/connect.js?app=<your application id>"></script>
+<script src="http://plus-track.peerbelt.com/all/connect.js?app=<your application id>">
+</script>
 ```
 
-Valid application id is needed. To obtain one, <https://saas.peerbelt.com/#apply-for-beta>. One application id can cover multiple sites, in case one is looking for cross site promotions within the media group scope.
+> Valid application id is needed. To obtain one, <https://saas.peerbelt.com/#apply-for-beta>. One application id can cover multiple sites, in case one is looking for cross site promotions within the media group scope.
 
 ```connect.js?app=<app id>``` is a static combo with script typically loaded from the browser's cache. If still concerned about performance, you may want to add ```defer``` or ```async``` attribute. The script needs to fetch a session cookie, which can be also be done asynchronously with the ```@pb_async``` directive help.
 
