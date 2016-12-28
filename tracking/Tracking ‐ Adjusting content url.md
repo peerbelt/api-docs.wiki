@@ -13,18 +13,18 @@ prior to library initialization set:
 window["@pb_content_base"] = <new content url here>
 ```
 
-after library initialization call
+after library initialization call:
 ```JavaScript
-$peerbelt.reset( <new content url > )
+$peerbelt.reset( <new content url> )
 ```
 
-> Though the library does gracefully handle haschange event, replaceState, pushState, popstate support is relatively new and not heavily used just yet. The library may need your help reporting outstanding problems, or simply put a temp patch in place via a ```reset``` call.
+> Though the library does gracefully handle haschange event, the replaceState, pushState, popstate support is relatively new and not heavily used just yet. We do need your help reporting and resolving outstanding problems, while putting a temp patch in place via the ```reset``` call.
 
 
-####[Behavioral collection control](Tracking-‐-Behavioral-collection-control) ####
+####[Behavior collection control→](Tracking-‐-Behavior-collection-control) ####
 
 ####[←Initialization handlers](./Tracking-‐-Initialization-handlers) ####
 
-####[←Home](Home) ####
+####[↵Home](Home) ####
 
 

@@ -11,7 +11,8 @@ There are several types of documentation available on this website:
 	* [Overview](./Tracking-‐-Overview)
 	* [Simple usage](./Tracking-‐-Simple-usage)
 	* [Initialization handlers](./Tracking-‐-Initialization-handlers)
-	* [Behavioral collection control](Tracking-‐-Behavioral-collection-control)
+	* [Behavior collection control](Tracking-‐-Behavior-collection-control)
+	* [Directives](Tracking-‐-directives)
 
 * Content Recommendations
 

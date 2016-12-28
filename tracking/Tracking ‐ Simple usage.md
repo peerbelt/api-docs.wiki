@@ -14,11 +14,11 @@ As mentioned, the tracking library is autonomous and capable of figuring browser
 
 The tracking does work with single page applications, automatically reinitializing the session cookie on context switch. The site developer has fine grained control over the process, though no custom code is typically needed.
 
-####[Initialization handlers](Tracking-‐-Initialization-handlers) ####
+####[Initialization handlers→](Tracking-‐-Initialization-handlers) ####
 
 ####[←Overview](Tracking-‐-Overview) ####
 
-####[←Home](Home) ####
+####[↵Home](Home) ####
 
 
 
