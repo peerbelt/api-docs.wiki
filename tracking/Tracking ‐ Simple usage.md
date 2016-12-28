@@ -1,7 +1,9 @@
 
 To initialize the library, add this to the html page preferably before the body closing tag:
 
+```HTML
 <script src="http://plus-track.peerbelt.com/all/connect.js?app=<your application id>"></script>
+```
 
 Valid application id is needed. To obtain one, <https://saas.peerbelt.com/#apply-for-beta>. One application id can cover multiple sites, in case one is looking for cross site promotions within the media group scope.
 
