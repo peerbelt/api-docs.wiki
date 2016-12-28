@@ -32,5 +32,5 @@ Calling resume with start collecting behavioral data and content stats. Think of
 
 ####[←Adjusting content url](Tracking-‐-Adjusting-content-url) ####
 
-####[↩Home](Home) ####
+####[↲Home](Home) ####
 

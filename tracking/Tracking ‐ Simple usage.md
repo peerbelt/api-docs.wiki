@@ -18,7 +18,7 @@ The tracking does work with single page applications, automatically reinitializi
 
 ####[←Overview](Tracking-‐-Overview) ####
 
-####[↩Home](Home) ####
+####[↲Home](Home) ####
 
 
 

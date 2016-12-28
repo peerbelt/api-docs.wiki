@@ -25,6 +25,6 @@ $peerbelt.reset( <new content url> )
 
 ####[←Initialization handlers](./Tracking-‐-Initialization-handlers) ####
 
-####[↩Home](Home) ####
+####[↲Home](Home) ####
 
 

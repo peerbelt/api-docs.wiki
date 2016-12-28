@@ -25,6 +25,6 @@ You do not necessarily need to cache the Peerbelt library object, since it is al
 
 ####[←Simple usage](Tracking-‐-Simple-usage) ####
 
-####[↩Home](Home) ####
+####[↲Home](Home) ####
 
 

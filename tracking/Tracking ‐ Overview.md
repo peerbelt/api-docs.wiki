@@ -16,4 +16,4 @@ The library handles variety of behavioral events. It is designed to work on desk
 
 ####[Simple usage→](Tracking-‐-Simple-usage) ####
 
-####[↩Home](Home) ####
+####[↲Home](Home) ####
