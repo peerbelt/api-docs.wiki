@@ -10,6 +10,6 @@ As far as we are aware, Peerbelt offers the only content recommendation that avo
 
 #### [What is Peerbelt?](About-‐-What-is-Peerbelt) ####
 
-####↩[Home](Home) ####
+####[←Home](Home) ####
 
 
