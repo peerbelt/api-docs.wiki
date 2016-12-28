@@ -30,7 +30,7 @@ Calling resume with start collecting behavioral data and content stats. Think of
 
 ####[Directives→](Tracking-‐-Directives) ####
 
-####[←Adjusting content url→](Tracking-‐-Adjusting-content-url) ####
+####[←Adjusting content url](Tracking-‐-Adjusting-content-url) ####
 
 ####[↵Home](Home) ####
 
