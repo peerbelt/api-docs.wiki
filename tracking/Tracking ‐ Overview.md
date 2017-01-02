@@ -1,9 +1,11 @@
 
-To rank and later recommend content, Peerbelt needs two pieces of information on each and every page:
+To rank and later recommend content, Peerbelt needs two pieces of information on each and every site page:
 * general visitor's experience info on each visit
 * textual, metadata context and content statistics
 
-The Peerbelt tracking library collects these. Implicit, anonymous<sup>1</sup>, non-identifying usage statistics are gathered and preaggregated. While behavioral statistics collection is in progress, the code collects general information about the content on the screeen. This allows us to crawl the site at the same time as visitors are consuming content on it. Preaggregated behavioral stats are sent to Peerbelt on 10 second intervals.
+We've built autonomous JavaScript library to collects these. It is designed, so it has minimal impact on the site user experience and performance.
+
+Implicit, anonymous<sup>1</sup>, non-identifying usage statistics are gathered and preaggregated. While behavioral statistics collection is in progress, the code collects general information about the content on the screeen. This allows us to crawl the site at the same time as visitors are consuming content on it. Preaggregated behavioral stats are sent to Peerbelt on 10 second intervals.
 
 The metadata gathered contains textual info like title, short page synopsis, text and video statistics, images and fragmentation. This information is later used to pool similar content together, with recommendations emerging from the pool only after behavioral scores are applied. Metadata is embedded and sent to Peerbelt as part of the first stats packet.
 
