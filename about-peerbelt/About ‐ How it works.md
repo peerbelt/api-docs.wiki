@@ -8,8 +8,8 @@ In the process, the observed behavior across the entire population that has touc
 As far as we are aware, Peerbelt offers the only content recommendation that avoids the "rich-becomes-richer" trap. The result is fast passed, dynamic, constantly self aligning, contemporary, and near-real-time content recommendation procedure visitors like according to the statistics.
 
 
-#### [←What is Peerbelt](About-‐-What-is-Peerbelt) ####
+#### [← What is Peerbelt](About-‐-What-is-Peerbelt) ####
 
-####[↻Home](Home) ####
+####[↻ Home](Home) ####
 
 
