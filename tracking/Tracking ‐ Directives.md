@@ -8,11 +8,10 @@ $peerbelt.reset()
 
 
 
-> <sub>While originally the directives could be specified both as META tags and window object variables, the META tag support had been deprecated. Today, one writes: </sub>
+> <sub>While originally the directives could be specified both as META tags and window object variables, the META tag support had been deprecated. Today, to have the statistics collected printed in the browser console prior to sending them to Peerbelt, one writes: </sub>
 ```JavaScript
 window[ "@pb_debug" ] = true;
 ```
-<sub>to have the statistics collected printed in the browser console, prior to sending them to Peerbelt</sub>
 
 
 ### @pb_content_base
