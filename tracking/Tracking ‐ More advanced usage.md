@@ -4,8 +4,17 @@ The page shows some of the more advanced Peerbelt tracking API usage with exampl
 ### To link the content on the screen to a particular bin (category) call
 
 ```JavaScript
-$peerbelt.bins.set( <single bin as string> );
-$peerbelt.bins.set( [ <bin as string>, <bin2 as string>, <bin3 as string>, ... ] , <optional path separator, if the items in the array represent path segments> );
+$peerbelt.bins.set(
+	<single bin as string>
+);
+$peerbelt.bins.set(
+	[ <bin as string>,
+	  <bin2 as string>,
+	  <bin3 as string>,
+	  ...
+	],
+	<optional path separator, if the items in the array represent path segments>
+);
 ```
 
 The bin support requires some discussion. First, bin definitions are non-searchable, i.e. the text passed as a bin label is not indexed and not available for search.
@@ -35,7 +44,9 @@ bins. Peerbelt tracking makes these three associations easy in the first 5 sec p
 $peerbelt.bins.set(
 	[ "lower manhattan", 
 	  "stores",
-	  "shoes" ] , "\" );
+	  "shoes"
+	],
+	"\\" );
 ```
 
 If you need more control and want ```Century 21``` content excluded from the "lower manhattan" bin, simply call
@@ -52,7 +63,9 @@ or
 ```JavaScript
 $peerbelt.bins.set(
 	[ "lower manhattan\stores",
-	  "shoes" ], "\" );
+	  "shoes"
+	],
+	"\\" );
 ```
 
 During each page visit, you have the freedom of specifying different collection of bins for the url. On the server, the url gets associated with a union of all the bins your application has ever assigned to the particular url. Once classified in a certain way, the url stays classified this way until a ```bins.clear``` call is used to remove some of the classifications.
