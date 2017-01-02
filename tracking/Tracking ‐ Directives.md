@@ -122,6 +122,8 @@ The directive affects all the text, image, media extraction.
 
 Tells Peerbelt tracking to put the content in particular category, i.e bin. Later, the content recommendation scope may be limited to the earlier defined bin.
 
+String or Array of strings are the acceptable values.
+
 [Separate article explains the directive](Tracking-‐-More-advanced-usage) use with samples.
 
 
@@ -131,6 +133,8 @@ Tells Peerbelt tracking to put the content in particular category, i.e bin. Late
 Tells the tracking library to broaden the page context, associating it with certain tags. Later, the content recommendations may pick the content by the tags attached to it.
 
 This is different than bins, considering the tags are kept in their original textual form and searchable as the rest of the url text.
+
+String or Array of strings are the acceptable values.
 
 [Separate article explains the directive](Tracking-‐-More-advanced-usage) use with samples.
 
