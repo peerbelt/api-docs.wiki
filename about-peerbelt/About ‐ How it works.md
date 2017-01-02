@@ -1,5 +1,5 @@
 
-The alignment between site and visitor interests is done by automatically suggesting content related to the article or video currently on the screen. Compared to other content recommendation, Peerbelt's mechanism has subtle differences. 
+The alignment between site and visitor interests is done unattended by automatically suggesting content related to the article or video currently on the screen. Compared to other content recommendation, Peerbelt's mechanism has subtle differences. 
 
 The traditional content recommendation focuses on Natural Language Processing (NLP) alone. Peerbelt builds on top of it. We have built a behavioral filter on top of the pool of NLP suggested content items. The filter allows for really interesting in the eyes of the visitors content to surface and become actual recommendation. In contrast to other content recommendation engines, Peerbelt puts extreme weight on the implicit ```visitor <-> content``` interaction, giving visitors what they expect and when they expect it.
 
