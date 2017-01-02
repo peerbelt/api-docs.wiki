@@ -5,8 +5,8 @@ Directives define context parameters for the tracking library. They are optional
 ```JavaScript
 $peerbelt.reset()
 ```
-<sub> call.</sub>
-&nbsp;
+
+
 
 > <sub>While originally, the directives could be specified both as META tags and window object variables, the META tag support had been deprecated. Now, one writes: </sub>
 ```JavaScript
