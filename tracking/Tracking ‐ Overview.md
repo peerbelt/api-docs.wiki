@@ -3,7 +3,7 @@ To rank and later recommend content, Peerbelt needs two pieces of information on
 * general visitor's experience info on each visit
 * textual, metadata context and content statistics
 
-We've built autonomous JavaScript library to collects these. The library is designed to have minimal impact on the user experience and site performance.
+We've built autonomous JavaScript library to collects these. The library is designed to have negligible impact on the user experience and site performance.
 
 Implicit, anonymous<sup>1</sup>, non-identifying usage statistics are gathered and preaggregated. While behavioral statistics collection is in progress, the code collects general information about the content on the screeen. This allows us to crawl the site at the same time as visitors are consuming content. Preaggregated behavioral stats are sent to Peerbelt on 10 second intervals.
 
