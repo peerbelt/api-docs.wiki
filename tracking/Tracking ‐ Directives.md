@@ -1,11 +1,11 @@
 
 Directives define context parameters for the tracking library. They are optional, provided as library fine-tinning mechanism. At the same time the directives disable or replace the internal, built in tracking library discovery mechanisms. Something to keep in mind.
 
-> <sub>While originally, the directives could be specified both as META tags and window object variables, the META tag support had been deprecated. Now, one writes: </sub>
+> <sub>While originally, the directives could be specified both as META tags and window object variables, the META tag support had been deprecated. Now, one writes:
 ```JavaScript
 window[ "@pb_debug" ] = true;
 ```
-<sub>to have collected statistics reported  in the browser console, prior to sending them to Peerbelt</sub>
+to have the statistics collected printed in the browser console, prior to sending them to Peerbelt</sub>
 
 
 
@@ -62,8 +62,9 @@ window[ "@pb_media" ] =  {
 		"duration": 314.5 },
 	
 	"audio": {
-		"duration": 20 } };
+		"duration": 20 }
 
+};
 ```
 
 
