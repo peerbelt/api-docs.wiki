@@ -7,7 +7,6 @@ $peerbelt.reset()
 ```
 
 
-
 > <sub>While originally the directives could be specified both as META tags and window object variables, the META tag support had been deprecated. Today, to have the statistics collected printed in the browser console prior to sending them to Peerbelt, one writes: </sub>
 ```JavaScript
 window[ "@pb_debug" ] = true;
@@ -123,7 +122,7 @@ The directive affects all the text, image, media extraction.
 
 Tells Peerbelt tracking to put the content in particular category, i.e bin. Later, the content recommendation scope may be limited to the earlier defined bin.
 
-Separate categorization article explains the directive use with samples.
+[Separate article explains the directive](Tracking-‐-More-advanced-usage) use with samples.
 
 
 
@@ -133,9 +132,11 @@ Tells the tracking library to broaden the page context, associating it with cert
 
 This is different than bins, considering the tags are kept in their original textual form and searchable as the rest of the url text.
 
-Separate categorization article explains the directive use with samples.
+[Separate article explains the directive](Tracking-‐-More-advanced-usage) use with samples.
 
 
+
+####[More advanced usage →](Tracking-‐-More-advanced-usage) ####
 
 ####[← Behavior collection control](Tracking-‐-Behavior-collection-control) ####
 
