@@ -6,9 +6,11 @@ To initialize the library, add this to the html page preferably before the body 
 </script>
 ```
 
-> Valid application id is needed. To obtain one, <https://saas.peerbelt.com/#apply-for-beta>. Note, one application id can cover multiple sites, allowing for cross site promotions within a media group scope.
+> <sub>Valid application id is needed. To obtain one, <https://saas.peerbelt.com/#apply-for-beta>. Note, one application id can cover multiple sites, allowing for cross site promotions within a media group scope.</sub>
 
-```connect.js?app=<app id>``` is a static combo with script typically loaded from the browser's cache. If still concerned about performance, you may want to add ```defer``` or ```async``` attribute. Further, you may decide to host the library on your own servers. In this case, provide the Peerbelt server location via the ```@pb_base``` directive.
+```connect.js?app=<app id>``` is a static combo with script typically loaded from the browser's cache. If still concerned about performance, you may want to add ```defer``` or ```async``` attribute.
+
+> <sub>Further, you may decide to host the library on your own servers. In this case, provide the Peerbelt server location via the ```@pb_base``` directive.</sub>
 
 The script needs to fetch a session cookie, which can be also be done asynchronously with the ```@pb_async``` directive help.
 
