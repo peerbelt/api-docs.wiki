@@ -1,6 +1,13 @@
 
-@pb_content_base
+Directives define context parameters for the tracking library. They are optional, provided as library fine-tinning mechanism.
+
+> <sub>While originally, the directives could be specified both as META tags and window object variables, now the META tag support has been deprecated.</sub>
+
+
 pbuid = "@pb_uid"
+
+
+@pb_content_base
 
 pbasync = "@pb_async"
 
@@ -18,7 +25,7 @@ pbtags = "@pb_tags"
 
 pbbase = "@pb_base"
 
-####[←Behavior collection control](Tracking-‐-Behavior-collection-control) ####
+####[← Behavior collection control](Tracking-‐-Behavior-collection-control) ####
 
-####[↻Home](Home) ####
+####[↻ Home](Home) ####
 
