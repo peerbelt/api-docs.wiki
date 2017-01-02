@@ -12,9 +12,9 @@ To initialize the library, add this to the html page preferably before the body 
 
 > <sub>Further, you may decide to host the library on your own servers. In this case, provide the Peerbelt server location via the ```@pb_base``` directive.</sub>
 
-The script needs to fetch a session cookie, which can be also be done asynchronously with the ```@pb_async``` directive help.
+The script needs to fetch a session cookie, which can be also be done asynchronously with the use of ```@pb_async``` directive.
 
-As mentioned, the tracking library is autonomous and capable of figuring browser type, environment, elements to extract the page title and short synopsis from. On dynamic and personalized pages, it may still use guidance what to include in or exclude from the textual context and stats. This is done with CSS markers or use of ```@pb_*``` directives.
+As mentioned, the tracking library is autonomous and capable of figuring browser type, environment, elements to extract the page title and short synopsis from. On dynamic and personalized pages, it may still use guidance what to include in or exclude from the textual context and stats. This is done with CSS markers and / or use of ```@pb_*``` directives.
 
 The tracking does work with single page applications, automatically reinitializing the session cookie on context switch. The site developer has fine grained control over the process, though no custom code is typically needed.
 

@@ -21,10 +21,10 @@ assuming $peerbelt is not null, i.e. the code runs after ```connect.js``` in th
 
 You do not necessarily need to cache the Peerbelt library object, since it is always available post init via the ```$peerbelt``` variable. However, the initialization event may turn handy fine-tuning the page context, for instance providing a durable url in a one page web application.
 
-####[Adjusting content url→](Tracking-‐-Adjusting-content-url) ####
+####[Adjusting content url →](Tracking-‐-Adjusting-content-url) ####
 
-####[←Simple usage](Tracking-‐-Simple-usage) ####
+####[← Simple usage](Tracking-‐-Simple-usage) ####
 
-####[↻Home](Home) ####
+####[↻ Home](Home) ####
 
 
