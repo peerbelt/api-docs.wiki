@@ -49,13 +49,15 @@ $peerbelt.bins.set(
 	"\\" );
 ```
 
-If you need more control and want ```Century 21``` content excluded from the "lower manhattan" bin, simply call
+If you need more control and want ```Century 21``` content excluded from the ```lower manhattan``` bin, simply call
 
 ```JavaScript
 // notice the missing second param
 $peerbelt.bins.set(
 	[ "lower manhattan\stores",
-	  "lower manhattan\stores\shoes" ] );
+	  "lower manhattan\stores\shoes"
+	]
+);
 ```
 
 or
@@ -65,7 +67,8 @@ $peerbelt.bins.set(
 	[ "lower manhattan\stores",
 	  "shoes"
 	],
-	"\\" );
+	"\\"
+);
 ```
 
 During each page visit, you have the freedom of specifying different collection of bins for the url. On the server, the url gets associated with a union of all the bins your application has ever assigned to the particular url. Once classified in a certain way, the url stays classified this way until a ```bins.clear``` call is used to remove some of the classifications.
@@ -76,7 +79,7 @@ Setting the bins must happen in the first 2 seconds after the Peerbelt tracking 
 
 Consequent calls to bins.set in the context of a single url visit overwrite the previously set bin values for this particular visit. Whatever values made it to Peerbelt are being added to the set of all the bins passed in during prior page visits.
 
-The bins you put your application content in live within your application scope. If you associated ```http://locations.c21stores.com/en/downtown``` with "lower manhattan \ stores \ shoes", no other application will be able to see the bin or use the scopes defined by the your bins.
+The bins you put your application content in live within your application scope. If you associated ```http://locations.c21stores.com/en/downtown``` with ```lower manhattan \ stores \ shoes```, no other application will be able to see the bin or use the scopes defined by the your bins.
 
 
 ### To remove url from a bin (category) call
@@ -126,7 +129,7 @@ $peerbelt.tags.clear(
 	  ...
 	]
 );
-
+```
 
 ####[← Directives](Tracking-‐-Directives) ####
 
