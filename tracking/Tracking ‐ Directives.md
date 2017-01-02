@@ -4,8 +4,9 @@ Directives define context parameters for the tracking library. They are optional
 > <sub> The directives should ideally be specified prior to Peerbelt tracking library initialization. However, some of them, like the content CSS selectors are not needed until some 5 seconds post library init. If the directive values should be changed at later times, ensure the new values are in effect with a </sub>
 ```JavaScript
 $peerbelt.reset()
-```<sub> call.</sub>
-
+```
+<sub> call.</sub>
+&nbsp;
 
 > <sub>While originally, the directives could be specified both as META tags and window object variables, the META tag support had been deprecated. Now, one writes: </sub>
 ```JavaScript
