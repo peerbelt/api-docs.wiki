@@ -1,4 +1,6 @@
 
+Though the tracking library is designed to work with no external help, it does play nice with the existing page scripts providing notifications and offering rich API.
+
 To register a handler for the Peerbelt's library initialization event use either:
 
 ```JavaScript
