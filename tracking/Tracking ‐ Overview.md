@@ -11,7 +11,7 @@ The metadata gathered contains textual info like title, short page synopsis, tex
 
 The tracking library is designed as autonomous and is built with no dependencies. It extracts enough contextual information from the content page for the recommendation solution to work. The loading and "computationally heavy" operations like synopsis and text stats gathering are either asynchronous or happen few seconds after load/initialization. This way the effect on user experience and site is negligible.
 
-The library handles variety of behavioral events. It is designed to work on desktop and mobile devices. For instance, to make a call on whether the user interacts with the content, on a mobile device the library utilizes low pass filter and accelerometer events, while on the desktop pointer events are used. The library does even integrate with Facebook and Twitter APIs (if present on the page) allowing out of box interception of content sharing/content liking events.
+The library handles variety of behavioral events. It is designed to work on desktop and mobile devices. For instance, to make a call on whether the user interacts with the content, on a mobile device the library utilizes low pass filter and accelerometer events, while on the desktop pointer events are used. The library does integrate with Facebook and Twitter APIs (if present on the page) allowing for zero code, out of box interception of content sharing/content liking events.
 
 - - - - 
 > <sub>1<a name="1"></a>. While Peerbelt is not interested in associating the behavior on a page to a particular browser or device, the site owners may ask for personalization feature. In this case, browser identifying session or persistent cookies may be issued.</sub>
