@@ -1,7 +1,7 @@
 ### app
 ###### {String}
 The application making the call.
-> Discrepancy between app id and caller domain (identified by referrer HTTP header on Peerbelt side) results in a failed call.
+> <sup>Discrepancy between app id and caller domain (identified by referrer HTTP header on Peerbelt side) results in a failed call.</sup>
 
 
 ### demo
@@ -14,14 +14,14 @@ Allows for url remapping in case new version of the site changes the url templat
 Tells Peerbelt to only return items from certain categories / bins.
 
 
-### query <sup>or</sup> q 
+### query <sub>or</sub> q 
 ###### {String}
 The full text lookup defining the pool of recommendation candidates the visitor behavior selects actual recommendation from.
 
-> During relate request identified by the presence of url parameter, end point, or query parameter containing a HTTP URL, the query is only used as a backup and only in case no meta for the url exists in Peerbelt's index.
+> <sup>During relate request identified by the presence of url parameter, end point, or query parameter containing a HTTP URL, the query is only used as a backup and only in case no meta for the url exists in Peerbelt's index.</sup>
 
 
-### bare <sup>or</sup> b
+### bare <sub>or</sub> b
 
         /**
         * Whether full feature result page is displayed.
