@@ -19,6 +19,6 @@ The several types of documentation available on this website:
 	* [Overview](./Consume-‐-Overview)
 	* [Simple usage](./Consume-‐-Simple-usage)
 	* [Recommendation params](./Consume-‐-Recommendation-params)
-
+	* [Recommendation param samples](./Consume-‐-Recommendation-param-samples)
 
 
