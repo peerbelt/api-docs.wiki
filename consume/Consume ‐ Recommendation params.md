@@ -130,9 +130,9 @@ Use this parameter to override the default behavior. When set to zero, no series
 Only used in a relate type lookups
 
 ### uh
-###### {Array,Murmur3 Hashes}, optional, defaults to empty
+###### {Array,String}, optional, defaults to empty
 
-Hides specified urls (by Murmur3 hash) from the resultset.
+Hides specified urls from the resultset.
 
 ####[Recommendation param samples →](Consume-‐-Recommendation-param-samples) ####
 
