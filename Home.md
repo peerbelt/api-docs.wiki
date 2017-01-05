@@ -17,7 +17,8 @@ The several types of documentation available on this website:
 
 * Consume Content Recommendations
 	* [Overview](./Consume-‐-Overview)
-
+	* [Simple usage](./Consume-‐-Simple-usage)
+	* [Recommendation params](./Consume-‐-Recommendation-params)
 
 
 
