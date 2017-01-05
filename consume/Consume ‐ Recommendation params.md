@@ -134,6 +134,8 @@ Only used in a relate type lookups
 
 Hides specified urls (by Murmur3 hash) from the resultset.
 
+####[Recommendation param samples →](Consume-‐-Recommendation-param-samples) ####
+
 ####[← Simple usage](Consume-‐-Simple-usage) ####
 
 ####[↻ Home](Home) ####
