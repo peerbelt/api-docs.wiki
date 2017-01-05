@@ -1,33 +1,27 @@
 ### app
 ###### {String}
-
 The application making the call.
+> Discrepancy between app id and caller domain (identified by referrer HTTP header on Peerbelt side) results in a failed call.
 
-Discrepancy between app id and caller domain (identified by referrer HTTP header on Peerbelt side), results in a failed call
 
-    /**
-    * demo - Allows for url remapping in case new version of the site changes the url templates.
-    * {Boolean}
-    */
+### demo
+###### {Boolean}
+Allows for url remapping in case new version of the site changes the url templates.
 
-    /**
-    * bins - Tells Peerbelt to only return items from certain categories/bins.
-    * {Array,String}
-    */
-    
-    // remap fields as needed
-    var d, v, k, mappings = { 
 
-        /**
-        * The user full text lookup, if any.
-        * <p>
-        *   During relate request identified by the presence of url parameter, end point, or query parameter 
-        *   containing a HTTP URL, the query is only used as a backup and only in case no reference url exists 
-        *   in the index.
-        * </p>
-        * {String}
-        */
-        "query": "q", 
+### bins
+###### {Array,String}
+Tells Peerbelt to only return items from certain categories / bins.
+
+
+### query <sub>or</sub> q 
+###### {String}
+The full text lookup defining the pool of recommendation candidates the visitor behavior selects actual recommendation from.
+
+> During relate request identified by the presence of url parameter, end point, or query parameter containing a HTTP URL, the query is only used as a backup and only in case no meta for the url exists in Peerbelt's index.
+
+
+### bare <sub>or</sub> b
 
         /**
         * Whether full feature result page is displayed.
@@ -40,7 +34,6 @@ Discrepancy between app id and caller domain (identified by referrer HTTP header
         * </p>
         * {Boolean}
         */
-        "bare": "b", 
 
         /**
         * Allows for pagination, by skipping offset count of records. 
