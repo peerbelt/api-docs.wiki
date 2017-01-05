@@ -1,7 +1,7 @@
 ### app
 ###### {String}
 The application making the call.
-> <sup>Discrepancy between app id and caller domain (identified by referrer HTTP header on Peerbelt side) results in a failed call.</sup>
+> Discrepancy between app id and caller domain (identified by referrer HTTP header on Peerbelt side) results in a failed call.
 
 
 ### demo
@@ -18,57 +18,44 @@ Tells Peerbelt to only return items from certain categories / bins.
 ###### {String}
 The full text lookup defining the pool of recommendation candidates the visitor behavior selects actual recommendation from.
 
-> <sup>During relate request identified by the presence of url parameter, end point, or query parameter containing a HTTP URL, the query is only used as a backup and only in case no meta for the url exists in Peerbelt's index.</sup>
+> During relate request identified by the presence of url parameter, end point, or query parameter containing a HTTP URL, the query is only used as a backup and only in case no meta for the url exists in Peerbelt's index.
 
 
 ### bare <sub>or</sub> b
+###### {Boolean}
 
-        /**
-        * Whether full feature result page is displayed.
-        * <p>
-        *   If true, i.e. non-empty string, only bare results are returned. The (content) type of the returned data
-        *   is determined by Accept request header on target parameter. It also depends on the entry point hit.
-        *   The preference flows this way:
-        *       target parameter
-        *       entry point + Accept
-        * </p>
-        * {Boolean}
-        */
+Controls whether full feature result page is displayed. Deprecated and may be removed soon.
 
-        /**
-        * Allows for pagination, by skipping offset count of records. 
-        * <p>
-        *   Note, the existence of group parameter may bundle records together, scrolling down the resultset until
-        *   the size condition is fully satisfied. This means more records have been effectively fetched on the 
-        *   previous call. Assuming offset === sum( size of the prior pages ) is always wrong in the grouping case.
-        *   Use the server provided next page url instead.
-        * </p>
-        * {Numer}
-        */
-        "offset": "o", 
+> If true, i.e. non-empty string, only bare results are returned. The (content) type of the returned data is determined by Accept request header on target parameter. The behavior also depends on the entry point the parameter has been applied to.
+    What to render, i.e. return to caller follows this cascade:
+       	target parameter
+       	entry point + Accept
 
-        /**
-        * Determines how many items to return back, i.e up to scroll size items beginning at offset are returned. 
-        * <p>
-        *   Note, in case of similar results grouping, single page may have been composed by more than size results.
-        *   In the grouping case, always use the next scroll url as returned by the last call or 0.
-        * </p>
-        * {Numer}
-        */
-        "size": "s",
+### offset <sub>or</sub> o 
+###### {Numer}, defaults to 0
 
-        /**
-        * Instructs Peerbelt to perform related items lookup, instead of full text search on the query parameter. 
-        * <p>
-        *   The url parameter is mainly for request routing. Calling the relate endpoint does not expect or need
-        *   a url parameter. The referer request header is informative enough. Still, if you want to override the http
-        *   header value, you can do so.
-        *   When calling the index endpoint, passing url param forces the request to be routed and processed by 
-        *   the relate endpoint instead.
-        * </p>
-        * {String}
-        */
-        "url": "u", 
+Allows for pagination, by skipping offset count of records. 
+
+> Note, the presence of group parameter may bundle records together, scrolling down the resultset until the size condition is fully satisfied. This means more records than the ones returned have been likely fetched on the previous call in case of grouping. Assuming offset === sum( size of the prior pages ) is always wrong in the grouping case.
+
+> Use the server provided next page url instead of calculating offsets
+
+### size <sub>or</sub> s
+###### {Numer}, defaults to 20
+
+Determines how many items to return back, i.e up to scroll size items beginning at offset are returned. 
+
+> Note, in case of similar results grouping, single page may have been composed by more than size results.
+> In the grouping case, always use the next scroll url as returned by the last call or simply fetch all the items needed.
+
+### url <sub>or</sub> u
+###### {String}
+
+Instructs Peerbelt to perform related to this url items lookup, instead of full text search on the query parameter. 
+
+> The url parameter is mainly for request routing. Calling the relate endpoint does not expect or need a url parameter. The referer request header is informative enough. Still, if you want to override the http referer header value, use the this url param.
+
+> When calling the index endpoint, passing url param forces the request to be routed and processed by the relate endpoint instead.
 
         /**
         * The fields to return in the response. 
