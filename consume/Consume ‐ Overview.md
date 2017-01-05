@@ -9,6 +9,8 @@ Depending on your preferences, the content recommendations are returned as ```JS
 
 Peerbelt's consume API offers tracking mechanism, two in fact, so you can see the Peerbelt performance near real-time in the application console.
 
+The consume API has been optimized for both response size and latency. On Peerbelt servers we measure consume response times in the 20-65ms range 97% of the time. It is a low enough latency to achieve seamless integration in the client browser, with unnoticeable by the site visitor delay even with transatlantic, to Europe latency added.    
+
 ####[Simple usage →](Consume-‐-Simple-usage) ####
 
 ####[↻ Home](Home) ####
