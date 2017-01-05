@@ -14,14 +14,14 @@ Allows for url remapping in case new version of the site changes the url templat
 Tells Peerbelt to only return items from certain categories / bins.
 
 
-### query <sub>or</sub> q 
+### query <sup>or</sup> q 
 ###### {String}
 The full text lookup defining the pool of recommendation candidates the visitor behavior selects actual recommendation from.
 
 > During relate request identified by the presence of url parameter, end point, or query parameter containing a HTTP URL, the query is only used as a backup and only in case no meta for the url exists in Peerbelt's index.
 
 
-### bare <sub>or</sub> b
+### bare <sup>or</sup> b
 
         /**
         * Whether full feature result page is displayed.
