@@ -15,8 +15,8 @@ The several types of documentation available on this website:
 	* [Directives](Tracking-‐-directives)
 	* [More advanced usage](Tracking-‐-More-advanced-usage)
 
-* Content Recommendations
-	* < To be added >
+* Consume Content Recommendations
+	* [Overview](./Consume-‐-Overview)
 
 
 
