@@ -118,7 +118,7 @@ Yet another source of duplicates in a crowd-sourced systems is same or similar i
 
 Whenever the group param value is "include" (or any ^substring), the similar items under the top item are returned to the caller.
 
-### series-items <sub>or</sub> r,
+### series-items <sub>or</sub> r
 ###### {Number}, optional, defaults to 2
 
 Defines the number of items to return via series detection and lookup
@@ -129,7 +129,7 @@ Use this parameter to override the default behavior. When set to zero, no series
 
 Only used in a relate type lookups
 
-### uh,
+### uh
 ###### {Array,Murmur3 Hashes}, optional, defaults to empty
 
 Hides specified urls (by Murmur3 hash) from the resultset.
