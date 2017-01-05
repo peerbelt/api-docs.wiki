@@ -19,6 +19,8 @@ The query to be executed is defined by the already collected by Peerbelt trackin
 
 The ```(q)uery``` param deserves some discussion. Peerbelt's backend should serve many requests in short period of time. On large sites we noticed CDN covering about 30% of the request daily. The remaining 70% request were unique, always served by Peerbelt's backend. As result we can only perform lightweight and quick NLP on anything passed as ```(q)uery```. While the quick NLP covers a log of ground, it is not identical to the NLP performed on meta collected with the tracking API. While behavioral ranking compensates for deficiencies in the quick NLP, the relative performance of these recommendations, compared to the performance of items extracted after comprehensive NLP does not improve. For best results, we strongly advice running Peerbelt tracking on each and every page recommendations are served. The ```(q)ery``` is just temporary fallback or patch for until Peerbelt indexing processes the page for the first time, i.e. temp patch for the first few page visits.
 
+In case of ```json``` or ```html``` return type, you'd of course use ```XMLHttpRequest``` or ```JSONP```. The inconvenience, you'd also have to render the results and would not be able to benefit from the automatic performance statistics, unless special care was taken.
+
 ####[Recommendation params →](Consume-‐-Recommendation-params) ####
 
 ####[← Overview](Consume-‐-Overview) ####
